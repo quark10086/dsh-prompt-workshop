@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Prompt Workshop",
+    "description": "A 「优化」 button on the left of the composer: rewrites your draft into a structured prompt (text / image / video), with intent switching, several versions at once, inline editing, and one-click apply or send. It remembers your preferences, detects style drift, and only rewrites its underlying templates after a three-gate confirmation.",
+    "detail": "docs/DETAIL.md"
+  }
+}

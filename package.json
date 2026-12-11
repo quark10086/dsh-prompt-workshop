@@ -1,0 +1,52 @@
+{
+  "name": "dsh-prompt-workshop",
+  "version": "0.1.0",
+  "description": "提示词工坊：聊天框一键把草稿优化成结构化提示词（文本 / 图片 / 视频），结果可编辑、可回填，并记住你的偏好、检测风格漂移、按三道闸门重写底层模板。One-click prompt refinement for DeepSeek Harness drafts.",
+  "type": "module",
+  "main": "service.js",
+  "exports": {
+    ".": "./service.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "service.js",
+    "client.js",
+    "cordis.patch.yml",
+    "templates/*.md",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "prompt",
+    "prompt-engineering",
+    "prompt-optimization",
+    "storyboard",
+    "video-script",
+    "image-prompt",
+    "chinese"
+  ],
+  "license": "MIT"
+}
