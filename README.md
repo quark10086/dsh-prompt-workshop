@@ -8,7 +8,7 @@
 安装（在 DeepSeek Harness 的插件市场里搜「提示词工坊」，或用命令行）：
 
 ```sh
-dsh plugin add https://github.com/quark10086/dsh-prompt-workshop/releases/download/v0.1.0/dsh-prompt-workshop-0.1.0.tgz
+dsh plugin add github:quark10086/dsh-prompt-workshop
 ```
 
 ## 怎么用
